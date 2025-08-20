@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+whoosh
+beautifulsoup4
+lxml
+requests
